@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>橙果短剧_橙果短剧官网_热门短剧在线播放平台</title>
+<meta name="description" content="橙果短剧是专注高品质竖屏短剧的平台，汇集都市逆袭、甜宠、悬疑等热门题材，每日更新，支持多端观看，畅享流畅短剧体验。">
+<meta name="keywords" content="橙果短剧,短剧,竖屏短剧,橙果短剧官网">
+<link rel="canonical" href="https://www.chengguoduanju.example/">
+<style>
+:root{
+  --brand:#f97316;
+  --brand-dark:#c2410c;
+  --brand-soft:#fff3e8;
+  --accent:#0f766e;
+  --ink:#1f2430;
+  --muted:#5b6473;
+  --line:#e6e8ee;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.container{width:min(1180px,92%);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#fbbf24);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 4px 12px rgba(249,115,22,.35);
+}
+.logo span{color:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;color:var(--ink);
+}
+nav.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;font-weight:600;
+  box-shadow:0 4px 14px rgba(249,115,22,.35);
+}
+.nav-cta:hover{background:var(--brand-dark)!important;color:#fff!important}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#1b1f2a 0%,#2c2233 55%,#3a2418 100%);
+  color:#fff;padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(249,115,22,.45),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2}
+.hero-eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);
+  padding:.25rem .8rem;border-radius:999px;color:#fed7aa;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#fb923c}
+.hero p.lead{color:#d7dae2;font-size:1.05rem;margin:0 0 1.75rem;max-width:36rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.75rem 1.5rem;font-weight:600;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(249,115,22,.4)}
+.btn-primary:hover{background:#ea580c;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fdba74;outline-offset:2px}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.45rem;color:#fdba74}
+.hero-stats div span{font-size:.85rem;color:#aab0bd}
+.hero-visual{
+  display:grid;grid-template-columns:1fr 1fr;gap:1rem;transform:rotate(-2deg);
+}
+.hero-visual figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45);position:relative;background:#222}
+.hero-visual figure:nth-child(2){transform:translateY(1.6rem)}
+.hero-visual img{aspect-ratio:3/4;object-fit:cover;transition:transform .4s}
+.hero-visual figure:hover img{transform:scale(1.06)}
+.hero-visual figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.6rem .75rem;font-size:.8rem;
+  background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-weight:600;
+}
+
+/* Section base */
+section{padding:4rem 0}
+.section-head{max-width:44rem;margin-bottom:2.2rem}
+.section-head .kicker{color:var(--brand-dark);font-weight:700;font-size:.86rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2rem);margin:.4rem 0 .7rem;font-weight:800;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:#fff}
+
+/* Filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.tag-filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag-filters button{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.tag-filters button:hover{border-color:#fed7aa;color:var(--brand-dark)}
+.tag-filters button.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{position:relative}
+.search-box input{
+  width:16rem;max-width:100%;padding:.55rem .9rem .55rem 2.3rem;
+  border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);
+  font-size:.92rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(249,115,22,.18)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6;
+}
+.filter-hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 0}
+
+/* Cards grid */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 16px rgba(31,36,48,.05);
+  transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.drama img{aspect-ratio:3/4}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;font-weight:700;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted)}
+.actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .7rem;
+  font-size:.8rem;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:#fdba74;color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.liked{background:#fee2e2;border-color:#fca5a5;color:#b91c1c}
+.icon-btn.saved{background:#e0f2f1;border-color:#80cbc4;color:#0f766e}
+
+/* Feature strip */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.25rem;
+}
+.alt-bg .feature{background:var(--bg)}
+.feature .num{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:1px}
+.feature h3{margin:.45rem 0 .5rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* Article / editorial */
+.editorial{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start}
+.prose h2{margin-top:0}
+.prose h3{font-size:1.15rem;margin:1.8rem 0 .6rem;color:var(--brand-dark)}
+.prose p{margin:0 0 1rem;color:#3a4150}
+.quote{
+  border-left:4px solid var(--brand);background:var(--brand-soft);
+  padding:1rem 1.2rem;border-radius:0 12px 12px 0;color:#7c2d12;font-weight:500;margin:1.4rem 0;
+}
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 4px 16px rgba(31,36,48,.05)}
+.side-panel h3{margin:0 0 .8rem;font-size:1.02rem}
+.side-panel ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.7rem}
+.side-panel li{font-size:.9rem;color:var(--muted);padding-left:1rem;position:relative}
+.side-panel li::before{content:"";position:absolute;left:0;top:.65em;width:.4rem;height:.4rem;border-radius:50%;background:var(--brand)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.75rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;color:var(--ink);
+}
+.faq-item button:hover{background:var(--brand-soft)}
+.faq-item .chev{transition:transform .25s;color:var(--brand);font-weight:800}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-answer{max-height:16rem;padding-bottom:1.05rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line);display:flex;flex-direction:column;gap:1.6rem}
+.timeline .item{position:relative}
+.timeline .item::before{
+  content:"";position:absolute;left:-2.05rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand);
+}
+.timeline .date{font-size:.8rem;font-weight:700;color:var(--brand-dark);letter-spacing:.5px}
+.timeline h3{margin:.2rem 0 .35rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* CTA banner */
+.cta-banner{
+  background:linear-gradient(120deg,#1b1f2a,#3a2418);
+  border-radius:22px;color:#fff;padding:2.8rem 2rem;text-align:center;
+  box-shadow:0 18px 40px rgba(27,31,42,.25);
+}
+.cta-banner h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.6vw,1.9rem)}
+.cta-banner p{color:#cfd3dc;margin:0 auto 1.6rem;max-width:38rem}
+.cta-banner .btn-ghost{border-color:rgba(255,255,255,.35)}
+
+/* Footer */
+footer.site-footer{background:#141823;color:#aab0bd;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.9rem}
+footer a:hover{color:#fb923c}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d8494;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#1f2430;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:120;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(249,115,22,.45);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#ea580c}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:26rem;transform:none}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .editorial{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4%;box-shadow:0 12px 24px rgba(31,36,48,.08);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero{padding:3rem 0}
+  section{padding:2.8rem 0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr}
+  .search-box input{width:100%}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-banner{padding:2rem 1.2rem}
+}
+@media (max-width:420px){
+  .grid-4{grid-template-columns:1fr}
+  .hero-visual{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"橙果短剧",
+  "url":"https://www.chengguoduanju.example/",
+  "description":"橙果短剧是专注高品质竖屏短剧的平台，汇集都市逆袭、甜宠、悬疑等热门题材，每日更新。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chengguoduanju.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"橙果短剧",
+    "url":"https://www.chengguoduanju.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="橙果短剧首页">
+      <span class="logo-mark" aria-hidden="true">橙</span>
+      <span>橙果<em style="font-style:normal;color:var(--brand-dark)">短剧</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#ranking">热播推荐</a></li>
+        <li><a href="#genres">题材分类</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#cta" class="nav-cta">立即观看</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">竖屏短剧 · 每日更新</span>
+        <h1 id="heroTitle">橙果短剧，把好故事装进<em>三分钟</em></h1>
+        <p class="lead">橙果短剧专注高品质竖屏短剧内容，覆盖都市逆袭、甜宠恋爱、悬疑推理与古装权谋等热门题材。我们坚持节奏明快、情感真实的创作标准，让每一次点开都值回时间。</p>
+        <div class="hero-actions">
+          <a href="#ranking" class="btn btn-primary">浏览热播短剧 →</a>
+          <a href="#genres" class="btn btn-ghost">按题材筛选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2600+</strong><span>上线短剧集</span></div>
+          <div><strong>1800万</strong><span>月度观看人次</span></div>
+          <div><strong>98%</strong><span>播放完成率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="橙果短剧都市逆袭题材剧集封面剧照" loading="lazy">
+          <figcaption>都市逆袭 · 一夜之间</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="橙果短剧悬疑题材剧集海报画面" loading="lazy">
+          <figcaption>悬疑推理 · 第七封信</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature strip -->
+  <section aria-labelledby="whyTitle" style="padding-top:3rem;">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Why Chengguo</span>
+        <h2 id="whyTitle">为什么选择橙果短剧</h2>
+        <p>从选本、拍摄到上线，橙果短剧以完整的内容工业流程，持续输出可看性稳定的短剧作品。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="num">01</div>
+          <h3>三分钟一集</h3>
+          <p>单集时长控制在两三分钟内，通勤、午休、睡前随时接续，不占用整块时间。</p>
+        </article>
+        <article class="feature">
+          <div class="num">02</div>
+          <h3>题材覆盖广</h3>
+          <p>都市逆袭、甜宠恋爱、悬疑推理、家庭伦理、古装权谋五条主线并行更新。</p>
+        </article>
+        <article class="feature">
+          <div class="num">03</div>
+          <h3>高清流畅播放</h3>
+          <p>自适应码率与预加载策略，弱网环境也能保持橙果短剧剧集的连续观看体验。</p>
+        </article>
+        <article class="feature">
+          <div class="num">04</div>
+          <h3>每日更新机制</h3>
+          <p>固定更新时间表，追更不迷路；热门剧集加更，评论区同步推送提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking / drama list with filter -->
+  <section id="ranking" class="alt-bg" aria-labelledby="rankTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Top Picks</span>
+        <h2 id="rankTitle">橙果短剧热播榜</h2>
+        <p>以下为近期在橙果短剧上表现突出的剧集，可按题材筛选或直接搜索名称，快速找到想看的作品。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tag-filters" id="tagFilters" role="group" aria-label="题材筛选">
+          <button class="active" data-tag="all">全部</button>
+          <button data-tag="都市">都市</button>
+          <button data-tag="甜宠">甜宠</button>
+          <button data-tag="悬疑">悬疑</button>
+          <button data-tag="古装">古装</button>
+          <button data-tag="家庭">家庭</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索短剧名称或简介</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名、演员或简介">
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">共 8 部作品，正在展示全部题材。</p>
+
+      <div class="grid grid-4" id="dramaGrid">
+
+        <article class="card drama" data-tag="都市" data-title="一夜之间我成了董事长" data-desc="负债青年接手家族企业的逆袭之路" data-actors="林墨 苏晚">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《一夜之间我成了董事长》都市逆袭剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">都市逆袭</span>
+            <h3>一夜之间我成了董事长</h3>
+            <p>负债青年意外接手家族企业，在商战与亲情之间寻找自己的位置。</p>
+            <div class="meta">
+              <span>林墨、苏晚</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="1286">♥ <b>1286</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="甜宠" data-title="心动便利店" data-desc="深夜便利店里的双向暗恋" data-actors="许知 何遇">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《心动便利店》甜宠恋爱剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">甜宠恋爱</span>
+            <h3>心动便利店</h3>
+            <p>深夜便利店的常客与夜班店员，用一杯热饮开启的双向暗恋。</p>
+            <div class="meta">
+              <span>许知、何遇</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="984">♥ <b>984</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="悬疑" data-title="第七封信" data-desc="每周一封匿名信引发的连环谜题" data-actors="程野 姜宁">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《第七封信》悬疑推理剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">悬疑推理</span>
+            <h3>第七封信</h3>
+            <p>记者收到匿名信线索，追查十年前的旧案，真相层层反转。</p>
+            <div class="meta">
+              <span>程野、姜宁</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="1542">♥ <b>1542</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="古装" data-title="长安小厨娘" data-desc="市井少女凭厨艺入宫的故事" data-actors="柳青 裴晏">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《长安小厨娘》古装权谋剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">古装权谋</span>
+            <h3>长安小厨娘</h3>
+            <p>市井少女凭一手好厨艺入宫，在人情与权谋间守住本心。</p>
+            <div class="meta">
+              <span>柳青、裴晏</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="876">♥ <b>876</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="家庭" data-title="回家的第三年" data-desc="回家创业的年轻人与父母的相处" data-actors="周舟 陈岚">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《回家的第三年》家庭伦理剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">家庭伦理</span>
+            <h3>回家的第三年</h3>
+            <p>年轻人回乡创业，与父母在观念碰撞中重新理解彼此。</p>
+            <div class="meta">
+              <span>周舟、陈岚</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="654">♥ <b>654</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="都市" data-title="合租室友是老板" data-desc="职场与出租屋的双重误会" data-actors="沈鸣 白露">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《合租室友是老板》都市职场剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">都市职场</span>
+            <h3>合租室友是老板</h3>
+            <p>刚入职的新人发现合租室友竟是自己的直属上司，误会接连发生。</p>
+            <div class="meta">
+              <span>沈鸣、白露</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="1103">♥ <b>1103</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="甜宠" data-title="雨天遇见你" data-desc="一场暴雨带来的意外重逢" data-actors="苏禾 顾言">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《雨天遇见你》都市甜宠剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">都市甜宠</span>
+            <h3>雨天遇见你</h3>
+            <p>一场暴雨让多年未见的两人重逢，旧日心事重新被翻出。</p>
+            <div class="meta">
+              <span>苏禾、顾言</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="742">♥ <b>742</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card drama" data-tag="悬疑" data-title="零点直播间" data-desc="午夜直播间的神秘观众" data-actors="顾昭 宋瑶">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="橙果短剧《零点直播间》悬疑反转剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">悬疑反转</span>
+            <h3>零点直播间</h3>
+            <p>主播每次零点开播，都会收到一条来自未来的提醒弹幕。</p>
+            <div class="meta">
+              <span>顾昭、宋瑶</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="968">♥ <b>968</b></button>
+                <button class="icon-btn save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Genres -->
+  <section id="genres" aria-labelledby="genreTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Categories</span>
+        <h2 id="genreTitle">橙果短剧的五大题材脉络</h2>
+        <p>题材是短剧的第一入口。橙果短剧围绕五条主线建立选题库，每一条都有稳定的受众与创作团队支撑。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=600&q=70" alt="橙果短剧都市逆袭题材创作幕后画面" loading="lazy">
+          <div class="card-body">
+            <h3>都市逆袭</h3>
+            <p>从职场新人熬到核心岗位，从负债到翻身，都市逆袭题材强调情绪落差的释放。橙果短剧在该品类上坚持“前三十秒给钩子、每集结尾留悬念”的叙事节奏，让观众在碎片时间里也能获得完整的情绪闭环。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="橙果短剧甜宠恋爱题材女主角剧照" loading="lazy">
+          <div class="card-body">
+            <h3>甜宠恋爱</h3>
+            <p>甜宠是短剧里最稳定的情绪供给。橙果短剧在情感刻画上避免悬浮，注重生活细节的积累——一杯热饮、一次顺路的接送，都比夸张的告白更能留住观众。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=600&q=70" alt="橙果短剧悬疑推理题材场景画面" loading="lazy">
+          <div class="card-body">
+            <h3>悬疑推理</h3>
+            <p>短剧做悬疑的难点在于信息密度。橙果短剧采用“一个核心谜题、三条线索、两次反转”的结构，保证观众每一集都能拿到新信息，同时不会因为线索过多而失去耐心。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506461883276-594a12b11cf3?auto=format&fit=crop&w=600&q=70" alt="橙果短剧古装权谋题材服化道画面" loading="lazy">
+          <div class="card-body">
+            <h3>古装权谋</h3>
+            <p>古装题材考验制作成本与服化道功底。橙果短剧以轻量场景聚焦人物关系，用小体量讲清权力与人情，降低观看门槛，也保留了古装剧的韵味。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=70" alt="橙果短剧家庭伦理题材生活场景" loading="lazy">
+          <div class="card-body">
+            <h3>家庭伦理</h3>
+            <p>家庭题材贴近现实，容易引发讨论。橙果短剧聚焦两代人的观念差异，不刻意制造对立，而是把冲突放在具体的生活选择上，让讨论有落点。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="橙果短剧内容制作团队现场工作画面" loading="lazy">
+          <div class="card-body">
+            <h3>持续开拓的新题材</h3>
+            <p>除上述五类之外，橙果短剧也在尝试轻科幻、职场成长与喜剧方向，以小体量试水，根据观众反馈决定是否扩充，让内容库保持更新鲜的活力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial -->
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Editorial</span>
+        <h2 id="newsTitle">橙果短剧观察：短剧行业的节奏与选择</h2>
+        <p>短剧已经不是新鲜词，但它正在经历从“数量”到“质量”的转折。以下是橙果短剧团队对行业变化的几点观察。</p>
+      </div>
+      <div class="editorial">
+        <div class="prose">
+          <h3>一、短剧的竞争，最终回到故事本身</h3>
+          <p>过去几年，短剧行业依靠流量红利快速扩张，大量作品在选题上互相模仿。但当观众的观看经验变多，单纯的题材堆叠难以维持点击。橙果短剧的判断是：短剧并不等于粗糙，它只是把叙事压强提高了。三分钟一集，要求每一集都必须有信息推进，这对编剧的取舍能力反而提出了更高要求。</p>
+          <p>在实际创作中，橙果短剧要求每个项目先完成“十集大纲”再进入拍摄，确保主线矛盾在前十集内清晰成立。这个流程看起来繁琐，却是避免中段注水最有效的方式。</p>
+          <div class="quote">“三分钟的容量，容不下铺垫，但容得下真实。”——橙果短剧内容团队</div>
+          <h3>二、竖屏不是限制，而是新的镜头语法</h3>
+          <p>竖屏构图天然适合人物特写，也更强调表情与动作的细微变化。橙果短剧在拍摄现场会调整调度方式，减少横向大场面，转而用人物关系推进剧情。观众手里的屏幕变小了，但人物之间的距离反而更近。</p>
+          <p>这种镜头语法也影响剪辑逻辑：转场更短、信息更集中、字幕提示更清晰。橙果短剧的后期团队会针对移动端观看场景做亮度与对比度校正，确保在不同屏幕下都能看清细节。</p>
+          <h3>三、观众的时间成本正在被重新定价</h3>
+          <p>追更一部长剧需要规划整片时间，而短剧的优势是可以随时进入、随时退出。橙果短剧在排播上采用“每日固定时段更新 + 完结剧集整季释放”并行的方式，既照顾追更观众，也照顾想一次性看完的观众。</p>
+          <p>在内容之外，平台也在优化交互细节：剧集页提供剧情简介与后续预告，收藏列表支持跨设备同步，评论区按剧集维度归档，方便观众围绕同一段剧情讨论。</p>
+          <h3>四、关于橙果短剧的下一步</h3>
+          <p>橙果短剧将继续扩充自有内容库，同时与优质制作团队建立长期合作。题材上，除了延续都市、甜宠、悬疑、古装和家庭五条主线，平台也会为新人导演留出试验空间，让更多新鲜的表达有机会被看到。</p>
+        </div>
+        <aside class="side-panel" aria-labelledby="panelTitle">
+          <h3 id="panelTitle">近期更新速览</h3>
+          <ul>
+            <li>《一夜之间我成了董事长》第 12 集已上线，商战线进入关键节点。</li>
+            <li>《第十封信》番外篇定档，补完主线之外的支线人物。</li>
+            <li>《雨天遇见你》完整季已开放连看。</li>
+            <li>都市与家庭题材新项目进入剧本阶段。</li>
+            <li>评论区已支持按集归档，方便讨论剧情。</li>
+          </ul>
+          <div style="margin-top:1.2rem;padding-top:1.1rem;border-top:1px solid var(--line);">
+            <h3 style="margin-bottom:.5rem">内容制作标准</h3>
+            <p style="font-size:.9rem;color:var(--muted);margin:0;">单集 2–3 分钟 · 主线前十集成型 · 每集结尾设置悬念钩子 · 完结剧集整季释放。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Roadmap</span>
+        <h2 id="timelineTitle">橙果短剧的成长轨迹</h2>
+        <p>从最初的几部试验作品，到如今稳定的内容更新机制，橙果短剧一步步把短剧这件事做扎实。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <div class="date">2021 · 起步</div>
+          <h3>第一批竖屏短剧上线</h3>
+          <p>以都市职场与甜宠两条线切入，完成首批十余部短剧的制作与上线，验证了竖屏叙事的可行性。</p>
+        </div>
+        <div class="item">
+          <div class="date">2023 · 扩展</div>
+          <h3>五大题材线成型</h3>
+          <p>增加悬疑、古装与家庭伦理题材，建立固定更新时段与剧集档案，日均更新量显著提升。</p>
+        </div>
+        <div class="item">
+          <div class="date">2025 · 升级</div>
+          <h3>内容标准与交互体验同步升级</h3>
+          <p>推行“十集大纲”前置流程，上线收藏同步、按集归档评论与剧集预告功能，观看体验更加完整。</p>
+        </div>
+        <div class="item">
+          <div class="date">2026 · 当前</div>
+          <h3>自研与共创并行</h3>
+          <p>保持自有内容库更新节奏，同时邀请新锐制作团队参与共创，尝试轻科幻与喜剧等新方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于橙果短剧的常见问题</h2>
+        <p>整理了几个观众经常问到的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+
+        <div class="faq-item">
+          <button aria-expanded="false">
+            <span>橙果短剧的剧集多久更新一次？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><p>橙果短剧采用固定排播节奏，连载剧集每日在固定时段更新，热门项目会根据制作进度安排加更；已完结的剧集则支持整季连续观看，不必逐日等待。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button aria-expanded="false">
+            <span>观看橙果短剧需要注册账号吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><p>大部分公开剧集无需登录即可观看。注册账号后可以获得收藏同步、追更提醒与评论归档等附加功能，方便长期追剧的用户管理自己的观看列表。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button aria-expanded="false">
+            <span>短剧的画质与播放体验如何保证？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><p>橙果短剧采用自适应码率策略，会根据当前网络状况自动调整清晰度，并在播放前进行预加载。同时针对移动端屏幕做了亮度与对比度优化，弱网环境下也能保持连续观看。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button aria-expanded="false">
+            <span>如何找到自己喜欢的题材？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><p>可以在热播榜区域按题材标签筛选，也可以在搜索框输入剧名、演员或关键词。筛选与搜索都支持即时反馈，输入后会立即提示匹配结果数量。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button aria-expanded="false">
+            <span>橙果短剧会推出新的题材类型吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><p>会的。除都市、甜宠、悬疑、古装与家庭五条主线外，平台正在以轻体量方式尝试轻科幻、职场成长和喜剧方向，并依据观众反馈决定是否扩充为正式题材线。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-banner">
+        <h2 id="ctaTitle">打开橙果短剧，遇见下一部想追的剧</h2>
+        <p>无论你偏爱都市逆袭的爽快、甜宠恋爱的温柔，还是悬疑推理的层层反转，橙果短剧都为你备好了可以一口气看完的作品。</p>
+        <a href="#ranking" class="btn btn-primary">前往热播榜</a>
+        <a href="#genres" class="btn btn-ghost" style="margin-left:.5rem;">查看题材分类</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>橙果短剧</h3>
+        <p style="font-size:.9rem;margin:0;max-width:22rem;">专注高品质竖屏短剧的内容平台，以三分钟一集的节奏，把好故事带进你的碎片时间。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#ranking">热播推荐</a></li>
+          <li><a href="#genres">题材分类</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#genres">都市逆袭短剧</a></li>
+          <li><a href="#genres">甜宠恋爱短剧</a></li>
+          <li><a href="#genres">悬疑推理短剧</a></li>
+          <li><a href="#genres">古装权谋短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观看提示</h3>
+        <ul>
+          <li>单集 2–3 分钟</li>
+          <li>每日固定时段更新</li>
+          <li>完结剧集整季释放</li>
+          <li>支持收藏同步与追更提醒</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 橙果短剧 · 保留所有权利</span>
+      <span>橙果短剧官网 · 竖屏短剧在线播放平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* Filter + search */
+  var filterBtns = document.querySelectorAll('#tagFilters button');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dramaGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var activeTag = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var hay = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-desc') + ' ' + card.getAttribute('data-actors')).toLowerCase();
+      var matchTag = (activeTag === 'all') || tag === activeTag;
+      var matchQ = !q || hay.indexOf(q) !== -1;
+      var visible = matchTag && matchQ;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var tagText = activeTag === 'all' ? '全部题材' : '「' + activeTag + '」题材';
+    if(q){
+      filterHint.textContent = '搜索“' + q + '”在' + tagText + '下匹配到 ' + shown + ' 部作品。';
+    }else{
+      filterHint.textContent = '共 ' + shown + ' 部作品，正在展示' + tagText + '。';
+    }
+    if(shown === 0){
+      filterHint.textContent = '没有找到匹配的短剧，试试更换关键词或切换题材。';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* Like & save */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        num.textContent = base + 1;
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在收藏列表查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('#faqList .faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
